@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.northkeellabs/diskdelta",
+  "title": "DiskDelta",
+  "description": "Read-only MCP server for Windows: what grew on your drives, and what is safe to remove.",
+  "repository": {
+    "url": "https://github.com/northkeellabs/diskdelta",
+    "source": "github"
+  },
+  "websiteUrl": "https://northkeellabs.com/diskdelta",
+  "version": "0.1.4",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "diskdelta",
+      "version": "0.1.4",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}
