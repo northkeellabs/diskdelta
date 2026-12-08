@@ -55,7 +55,7 @@ jobs:
           mkdir pkg
           gh release download "$TAG" --dir pkg --pattern '*.tgz' --pattern 'SHA256SUMS.txt'
           cd pkg
-          tr -d '' < SHA256SUMS.txt | grep '\.tgz$' | sed 's/ \*/  /' | sha256sum -c -
+          tr -d '\015' < SHA256SUMS.txt | grep '\.tgz$' | sed 's/ \*/  /' | sha256sum -c -
           ls -l
       - name: Publish (OIDC, provenance on)
         run: npm publish ./pkg/*.tgz --provenance --access public
