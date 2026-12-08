@@ -1,10 +1,14 @@
 {
   "name": "diskdelta",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "mcpName": "com.northkeellabs/diskdelta",
   "type": "module",
   "description": "See what got added to your Windows drives recently and what is safe to remove. Local page for people, read-only MCP server for AI apps.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/northkeellabs/diskdelta.git"
+  },
   "author": "Northkeel Labs",
   "homepage": "https://northkeellabs.com/diskdelta",
   "keywords": [
